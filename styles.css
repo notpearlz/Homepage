@@ -1,0 +1,71 @@
+body {
+    padding: 0;
+    margin: 0;
+}
+
+main{
+    padding: 20px;
+}
+
+.aboutme {
+    display: flex;
+    align-items: center;
+}
+
+.aboutme h1 {
+    position: absolute;
+}
+.aboutme img {
+    width: 100px;
+}
+
+
+
+.mywork {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    
+    margin-top: 50px;
+    margin-bottom: 100px;
+    gap: 10px;
+}
+
+.mywork .card {
+    
+    max-width: 600px;
+    height: 200px;
+    background-color: blue;
+}
+
+
+footer {
+    height: 200px;
+    background-color: aqua;
+}
+
+
+
+
+
+@media (max-width: 1200px){
+    .mywork {
+        grid-template-columns: 1fr 1fr 1fr;
+
+    }
+}
+
+/* Tablet */
+@media (max-width: 768px){
+    .mywork {
+        grid-template-columns: 1fr 1fr;
+
+    }
+}
+
+/* Phone */
+@media (max-width: 480px){
+ .mywork {
+        grid-template-columns: 1fr;
+
+    }
+}
