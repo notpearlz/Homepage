@@ -4,24 +4,56 @@ body {
 }
 
 main{
-    padding: 20px;
+    display: grid;
+    grid-template-rows:auto;
 }
 
 .aboutme {
-    display: flex;
-    align-items: center;
+    padding: 20px;
+    margin-bottom: 10px;
 }
 
 .aboutme h1 {
-    position: absolute;
+
 }
 .aboutme img {
-    width: 100px;
+    width: 300px;
+    float: left;
 }
 
+.aboutme .description{
+    border: #000000 1px solid;
+    box-shadow: 2px 2px;
+ }
+.name {
+    position: relative;
+    top: 300px;
+}
+
+.aboutme .links{
+    display: flex;
+    justify-content: end;
+}
+
+.devicon-linkedin-plain {
+    font-size: 30px;
+}
+.devicon-github-original{
+    font-size: 30px;
+}
+.devicon-twitter-original{
+    font-size: 30px;
+}
+
+
+.work {
+    padding: 20px;
+
+}
 
 
 .mywork {
+
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     
