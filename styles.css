@@ -3,11 +3,6 @@ body {
     margin: 0;
 }
 
-main{
-    display: grid;
-    grid-template-rows:auto;
-}
-
 .aboutme {
     padding: 20px;
     margin-bottom: 10px;
@@ -21,17 +16,14 @@ main{
 }
 
 .aboutme .description{
-    margin-top: 100px;
+    margin-top: 50px;
+    padding: 10px;
     border: #000000 1px solid;
     box-shadow: 2px 2px;
  }
 .aboutme .name {
     font-size: 40px;
-    color: #ffffff;
-    position: relative;
 
-    top: 150px;
-    left: 120px;
 }
 
 .aboutme .links{
@@ -96,10 +88,22 @@ main{
 }
 
 footer {
-    height: 200px;
-    background-color: aqua;
+    display: flex;
+    justify-content: center;
+
+    padding: 20px;
+    background-color: rgb(40, 101, 224);
 }
 
+footer .contact-me {
+    color: #ebe1e1;
+    font-size: 20px;
+    margin-right: 50px;
+}
+footer img {
+    padding: 20px;
+    width: clamp(200px, 100%, 300px);
+}
 
 
 
@@ -121,6 +125,9 @@ footer {
 
 /* Phone */
 @media (max-width: 480px){
+    footer {
+        flex-wrap: wrap;
+    }
  .mywork {
         grid-template-columns: 1fr;
 
