@@ -17,13 +17,15 @@ header{
     background-position: center;
     background-size: cover;
 }
+
+
 .aboutme {
     padding: 20px;
     margin-bottom: 10px;
 }
 
 .aboutme .sbr-cover {
-    width: 400px;
+    width: clamp(300px, 100%, 400px);
     height: 400px;
     margin-right: 10px;
     float: left;
@@ -56,6 +58,9 @@ header{
 .aboutme .links{
     display: flex;
     justify-content: end;
+    color: inherit;
+    text-decoration: none;
+    
 }
 
 .devicon-linkedin-plain {
@@ -90,6 +95,11 @@ section {
 
 }
 
+.work {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
 .mywork {
 
     display: grid;
@@ -141,6 +151,7 @@ footer {
     display: flex;
     justify-content: center;
 
+    overflow: hidden;
     background-image: url(assets/sky.jpg);
     background-position: center;
     background-size: cover;
@@ -164,6 +175,14 @@ footer img {
     width: clamp(200px, 100%, 300px);
     border: var(--secondary-color) 3px solid;
 
+}
+footer .links{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    color: inherit;
+    text-decoration: none;
+    
 }
 
 .hl {
