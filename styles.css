@@ -1,4 +1,7 @@
 body {
+    display: flex;
+    flex-direction: column;
+    
     padding: 0;
     margin: 0;
 }
@@ -53,7 +56,7 @@ body {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     
-    margin-top: 30px;
+    margin-top: 20px;
     margin-bottom: 100px;
     gap: 20px;
 }
@@ -61,7 +64,7 @@ body {
 .mywork .card {
     
     max-width: 600px;
-    background-color: blue;
+    background-color: #2865e0;
 }
 
 .card .img {
@@ -70,6 +73,8 @@ body {
     align-items: center;
     justify-content: center;
     height: 300px;
+    font-size: 30px;
+    color: #ffffff;
 }
 
 .card .project {
@@ -92,7 +97,7 @@ footer {
     justify-content: center;
 
     padding: 20px;
-    background-color: rgb(40, 101, 224);
+    background-color: #2865e0;
 }
 
 footer .contact-me {
